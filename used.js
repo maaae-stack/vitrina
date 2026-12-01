@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -75,23 +75,6 @@
    "priv": false
   },
   {
-   "id": "208aa277-fe0a-4fca-8e5c-30dc34c239f9",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-lynx-rave-re-850etec-cat_ma53009-208aa277-fe0a-4fca-8e5c-30dc34c239f9",
-   "brand": "BRP",
-   "make": "Lynx",
-   "fam": "Rave",
-   "trim": "RE 850 E-TEC",
-   "kind": "sport",
-   "year": 2022,
-   "km": 3321,
-   "price": 10995,
-   "city": "Сент-Юбер",
-   "prov": "QC",
-   "engine": "850 E-TEC, 165 л.с.",
-   "note": "Цену уже снизили на 3 400 C$. Рядом с Монреалем.",
-   "priv": false
-  },
-  {
    "id": "59a759c2-de59-4fd2-9d4d-eb12d90315fe",
    "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-x-850-e-tec-165-cat_ma53009-59a759c2-de59-4fd2-9d4d-eb12d90315fe",
    "brand": "BRP",
@@ -157,23 +140,6 @@
    "prov": "QC",
    "engine": "600 EFI, 85 л.с.",
    "note": "Модель 2026 года, пробег 1 222 км. Комфортное сиденье, зеркала, защита рук.",
-   "priv": true
-  },
-  {
-   "id": "9fdc14e2-1770-454a-a0e5-8facadc83562",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-renegade-x-850-yellow-cat_ma53009-9fdc14e2-1770-454a-a0e5-8facadc83562",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Renegade",
-   "trim": "X 850 E-TEC",
-   "kind": "sport",
-   "year": 2023,
-   "km": 3540,
-   "price": 8200,
-   "city": "Шикутими",
-   "prov": "QC",
-   "engine": "850 E-TEC, 165 л.с.",
-   "note": "Шипованная гусеница 137\", электростарт, новые ролики вариатора.",
    "priv": true
   },
   {
@@ -259,6 +225,57 @@
    "prov": "QC",
    "engine": "600R E-TEC, 125 л.с.",
    "note": "Топовый рабочий с широкой гусеницей 24\", заводская гарантия до декабря 2026 и продлённая до 2029.",
+   "priv": false
+  },
+  {
+   "id": "03b8bdd3-e972-4413-b7c2-02040f359843",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-skandic-le-20-900-ace-silent-cobra-1-5-e-s-cat_ma53009-03b8bdd3-e972-4413-b7c2-02040f359843",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Skandic",
+   "trim": "LE 20\" 900 ACE",
+   "kind": "util",
+   "year": 2024,
+   "km": 250,
+   "price": 13995,
+   "city": "Жольет",
+   "prov": "QC",
+   "engine": "900 ACE, 90 л.с.",
+   "note": "Рабочий с широкой гусеницей 20\" и электростартером, пробег всего 250 км.",
+   "priv": false
+  },
+  {
+   "id": "ed87c541-4d82-4f88-ac61-a0bfa05bc01b",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-hce-850-154-cat_ma53009-ed87c541-4d82-4f88-ac61-a0bfa05bc01b",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Summit",
+   "trim": "HCE 850 E-TEC 154\"",
+   "kind": "mount",
+   "year": 2024,
+   "km": 1558,
+   "price": 13995,
+   "city": "Сен-Раймон",
+   "prov": "QC",
+   "engine": "850 E-TEC, 165 л.с.",
+   "note": "Горный с гусеницей 154\"×2,5\", стартером SHOT, защитой днища и бамперами.",
+   "priv": false
+  },
+  {
+   "id": "58adfb26-3c40-451a-9e5d-6039b6d03616",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-mxz-sport-137-600efi-yellow-cat_ma53009-58adfb26-3c40-451a-9e5d-6039b6d03616",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "MXZ",
+   "trim": "Sport 137\" 600 EFI",
+   "kind": "sport",
+   "year": 2026,
+   "km": 1263,
+   "price": 9900,
+   "city": "Тетфорд-Майнс",
+   "prov": "QC",
+   "engine": "600 EFI, 85 л.с.",
+   "note": "Свежий 2026 года с экономичным 600 EFI — недорогой вход в спортивный класс.",
    "priv": false
   },
   {
