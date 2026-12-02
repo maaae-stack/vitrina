@@ -177,7 +177,7 @@
    "eta": "2027-02-28",
    "etaText": "",
    "dest": "",
-   "reserved": false,
+   "reserved": true,
    "imgs": [
     "img/xmr-max-2027-1.jpg",
     "img/xmr-max-2027-2.jpg",
@@ -227,7 +227,7 @@
    "eta": "2027-02-28",
    "etaText": "",
    "dest": "",
-   "reserved": false,
+   "reserved": true,
    "imgs": [
     "img/xmr-max-2027-1.jpg",
     "img/xmr-max-2027-2.jpg",
