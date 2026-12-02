@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -38,23 +38,6 @@
    "prov": "QC",
    "engine": "900 ACE Turbo, 150 л.с.",
    "note": "Самый оснащённый туристический Expedition, пробег 365 км.",
-   "priv": false
-  },
-  {
-   "id": "87073119-ad17-48aa-a3d9-c987964c21e2",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-expedition-sport-900-ace-cat_ma53009-87073119-ad17-48aa-a3d9-c987964c21e2",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Expedition",
-   "trim": "Sport 900 ACE",
-   "kind": "tour",
-   "year": 2026,
-   "km": 2241,
-   "price": 13999,
-   "city": "Сен-Раймон",
-   "prov": "QC",
-   "engine": "900 ACE, 95 л.с.",
-   "note": "Демонстратор 2026 года. Двухместный, гусеница 16 × 154\".",
    "priv": false
   },
   {
@@ -211,23 +194,6 @@
    "priv": false
   },
   {
-   "id": "cce663de-6c59-407d-bacb-bcb7f1e3e71d",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-skandic-se-24-600r-e-tec-sile-cat_ma53009-cce663de-6c59-407d-bacb-bcb7f1e3e71d",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Skandic",
-   "trim": "SE 24\" 600R E-TEC",
-   "kind": "util",
-   "year": 2026,
-   "km": 1915,
-   "price": 19145,
-   "city": "Альма",
-   "prov": "QC",
-   "engine": "600R E-TEC, 125 л.с.",
-   "note": "Топовый рабочий с широкой гусеницей 24\", заводская гарантия до декабря 2026 и продлённая до 2029.",
-   "priv": false
-  },
-  {
    "id": "03b8bdd3-e972-4413-b7c2-02040f359843",
    "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-skandic-le-20-900-ace-silent-cobra-1-5-e-s-cat_ma53009-03b8bdd3-e972-4413-b7c2-02040f359843",
    "brand": "BRP",
@@ -276,6 +242,57 @@
    "prov": "QC",
    "engine": "600 EFI, 85 л.с.",
    "note": "Свежий 2026 года с экономичным 600 EFI — недорогой вход в спортивный класс.",
+   "priv": false
+  },
+  {
+   "id": "eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-sp-165-850-2-5-e-s-cat_ma53009-eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Summit",
+   "trim": "SP 850 E-TEC 165\"",
+   "kind": "mount",
+   "year": 2023,
+   "km": 29,
+   "price": 12994,
+   "city": "Амки",
+   "prov": "QC",
+   "engine": "850 E-TEC, 165 л.с.",
+   "note": "Практически новый: пробег 29 км, гусеница 165\" с грунтозацепом 2,5\", электростарт.",
+   "priv": false
+  },
+  {
+   "id": "4a3bb4e3-f159-4d8a-83d2-afd778673ae6",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-expedition-le-600r-cat_ma53009-4a3bb4e3-f159-4d8a-83d2-afd778673ae6",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Expedition",
+   "trim": "LE 600R E-TEC",
+   "kind": "tour",
+   "year": 2022,
+   "km": 2400,
+   "price": 10995,
+   "city": "Л'Ансьен-Лоретт",
+   "prov": "QC",
+   "engine": "600R E-TEC, 125 л.с.",
+   "note": "Гусеница 20\", бамперы по всему периметру и скребки для снега.",
+   "priv": false
+  },
+  {
+   "id": "8a106719-aded-48a1-808f-c828ab0b46fb",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-backcountry-600r-cat_ma53009-8a106719-aded-48a1-808f-c828ab0b46fb",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Backcountry",
+   "trim": "600R E-TEC",
+   "kind": "cross",
+   "year": 2022,
+   "km": 1680,
+   "price": 8495,
+   "city": "Л'Ансьен-Лоретт",
+   "prov": "QC",
+   "engine": "600R E-TEC, 125 л.с.",
+   "note": "Пробег всего 1 680 км, состояние как у нового.",
    "priv": false
   },
   {
