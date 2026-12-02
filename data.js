@@ -199,7 +199,7 @@
    "year": "2027",
    "color": "Loft Green Satin",
    "price": 28800.0,
-   "eta": "2027-02-28",
+   "eta": "2026-12-31",
    "etaText": "",
    "dest": "",
    "reserved": false,
