@@ -3,7 +3,7 @@
  "rate": 84.69,
  "rubMarkup": 1.65,
  "rateDate": "2026-12-02",
- "epsmRub": 166000.0,
+ "epsmRub": 180000.0,
  "updated": "2026-12-02T00:58:39+03:00",
  "items": [
   {

@@ -163,7 +163,7 @@
 <div class="toast" id="toast" hidden></div>
 <div class="sheet-bg" id="sheet" hidden></div>
 
-<script src="data.js?v=20261203c"></script>
+<script src="data.js?v=20261203d"></script>
 <script src="used.js?v=20261203a"></script>
 <script src="assets/site.js?v=20261125a"></script>
 <script>
@@ -219,7 +219,7 @@ document.getElementById("whereList").textContent = Object.values(SELLERS).map(s 
 document.getElementById("rateVal").textContent = "1 $ = " + rateStr() + " ₽";
 const rd = (DATA.rateDate || "").split("-");
 document.getElementById("rateLbl").textContent = (rd.length === 3 ? "курс на " + rd[2] + "." + rd[1] : "курс на сегодня") + ", по нему считаем рубли";
-document.getElementById("epsmFaq").textContent = fmt(DATA.epsmRub || 166000) + " ₽";
+document.getElementById("epsmFaq").textContent = fmt(DATA.epsmRub || 180000) + " ₽";
 render(); route();
 document.addEventListener("citychange", () => { route(); const s = document.querySelector("#reqForm [name=city]"); if (CITY) s.value = CITY; });
 if (CITY) document.querySelector("#reqForm [name=city]").value = CITY;
