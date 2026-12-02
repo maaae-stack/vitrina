@@ -510,7 +510,7 @@
   },
   {
    "id": "bought-expedition-le-2027-1",
-   "stage": "bishkek",
+   "stage": "moscow",
    "type": "Снегоход",
    "make": "SKI-DOO",
    "model": "Expedition LE 20\" 900 ACE",
@@ -539,7 +539,7 @@
   },
   {
    "id": "bought-expedition-le-2027-2",
-   "stage": "bishkek",
+   "stage": "moscow",
    "type": "Снегоход",
    "make": "SKI-DOO",
    "model": "Expedition LE 20\" 900 ACE",
