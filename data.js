@@ -294,7 +294,7 @@
   },
   {
    "id": "preorder-xmrx-2",
-   "stage": "deposit",
+   "stage": "bought",
    "type": "Квадроцикл",
    "make": "CAN-AM",
    "model": "XMR 1000R",
@@ -316,7 +316,7 @@
   },
   {
    "id": "preorder-xmrx-3",
-   "stage": "deposit",
+   "stage": "bought",
    "type": "Квадроцикл",
    "make": "CAN-AM",
    "model": "XMR 1000R",
