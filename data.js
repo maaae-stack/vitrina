@@ -519,7 +519,7 @@
    "price": 26900,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "",
+   "dest": "tver",
    "reserved": false,
    "imgs": [
     "img/expedition-le-grey-2027-1.jpg",
@@ -548,7 +548,7 @@
    "price": 26900,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "",
+   "dest": "pskov",
    "reserved": false,
    "imgs": [
     "img/expedition-le-grey-2027-1.jpg",
