@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-12-03",
+ "updated": "2026-12-05",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -245,40 +245,6 @@
    "priv": false
   },
   {
-   "id": "eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-sp-165-850-2-5-e-s-cat_ma53009-eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Summit",
-   "trim": "SP 850 E-TEC 165\"",
-   "kind": "mount",
-   "year": 2023,
-   "km": 29,
-   "price": 12994,
-   "city": "Амки",
-   "prov": "QC",
-   "engine": "850 E-TEC, 165 л.с.",
-   "note": "Практически новый: пробег 29 км, гусеница 165\" с грунтозацепом 2,5\", электростарт.",
-   "priv": false
-  },
-  {
-   "id": "4a3bb4e3-f159-4d8a-83d2-afd778673ae6",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-expedition-le-600r-cat_ma53009-4a3bb4e3-f159-4d8a-83d2-afd778673ae6",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Expedition",
-   "trim": "LE 600R E-TEC",
-   "kind": "tour",
-   "year": 2022,
-   "km": 2400,
-   "price": 10995,
-   "city": "Л'Ансьен-Лоретт",
-   "prov": "QC",
-   "engine": "600R E-TEC, 125 л.с.",
-   "note": "Гусеница 20\", бамперы по всему периметру и скребки для снега.",
-   "priv": false
-  },
-  {
    "id": "8a106719-aded-48a1-808f-c828ab0b46fb",
    "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-backcountry-600r-cat_ma53009-8a106719-aded-48a1-808f-c828ab0b46fb",
    "brand": "BRP",
@@ -293,6 +259,40 @@
    "prov": "QC",
    "engine": "600R E-TEC, 125 л.с.",
    "note": "Пробег всего 1 680 км, состояние как у нового.",
+   "priv": false
+  },
+  {
+   "id": "4b30ccc3-c5e9-4129-a088-90f1d95f82ee",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-backcountry-xrs-850-e-tec-cat_ma53009-4b30ccc3-c5e9-4129-a088-90f1d95f82ee",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Backcountry",
+   "trim": "X-RS 154 850 E-TEC",
+   "kind": "cross",
+   "year": 2022,
+   "km": 2560,
+   "price": 10499,
+   "city": "Барри",
+   "prov": "ON",
+   "engine": "850 E-TEC, 165 л.с.",
+   "note": "Гусеница PowderMax 2.0\", 7.8\" цифровой дисплей, боковые сумки LinQ, подогрев визора и защита днища.",
+   "priv": false
+  },
+  {
+   "id": "4d05177f-f90c-4950-99e9-e8c8d2a5b9ed",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-mxz-x-rs-850-e-tec-smartshox-grey-cat_ma53009-4d05177f-f90c-4950-99e9-e8c8d2a5b9ed",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "MXZ",
+   "trim": "X-RS 850 E-TEC Smart-Shox",
+   "kind": "sport",
+   "year": 2024,
+   "km": 4000,
+   "price": 12495,
+   "city": "Мон-Лорье",
+   "prov": "QC",
+   "engine": "850 E-TEC, 165 л.с.",
+   "note": "Топовая спортивная версия X-RS с подвеской Smart-Shox, без ДТП, заметно дешевле аналогов.",
    "priv": false
   },
   {
