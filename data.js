@@ -567,38 +567,8 @@
    ]
   },
   {
-   "id": "bought-expedition-le-turbo-2027-1",
-   "stage": "road",
-   "type": "Снегоход",
-   "make": "SKI-DOO",
-   "model": "Expedition LE 20\" 900 ACE Turbo R",
-   "year": "2027",
-   "color": "Black",
-   "price": 29900,
-   "eta": "2026-11-27",
-   "etaText": "",
-   "dest": "",
-   "reserved": true,
-   "imgs": [
-    "img/expedition-turbo-2027-w1.jpg",
-    "img/expedition-turbo-2027-w2.jpg",
-    "img/expedition-turbo-2027-w3.jpg",
-    "img/expedition-turbo-2027-w4.jpg",
-    "img/expedition-turbo-2027-w5.jpg",
-    "img/expedition-turbo-2027-w6.jpg",
-    "img/expedition-turbo-2027-w7.jpg"
-   ],
-   "desc": "Новинка 2027 года: Ski-Doo Expedition LE 900 ACE Turbo R в чёрном цвете (Black). Самый мощный четырёхтактный Expedition: снегоход премиум-класса для долгих дней в седле: комфортно по трассе, уверенно по целине, вдвоём или с грузом. Универсальный — и для работы, и для отдыха.\n\nДвигатель: Rotax 900 ACE Turbo R — трёхцилиндровый четырёхтактный, 899 см³, с турбонаддувом, 180 л.с., жидкостное охлаждение. Электронный впрыск, бензин АИ-95. Электростартер.\n\nТрансмиссия: вариатор pDrive, электромеханический реверс, тормоза Brembo.\n\nГусеница и подвеска: Crosscut — ширина 20 дюймов (51 см), длина 154 дюйма (391 см), грунтозацеп 1,5 дюйма (3,8 см). Спереди RAS X с ходом 22 см, сзади uMotion с ходом 27 см, амортизаторы KYB. Лыжи Pilot 7.4, колея 99 см.\n\nКомфорт: двухместное сиденье с модульной компоновкой, подогрев ручек и курка газа у водителя и пассажира, очень высокое ветровое стекло, цифровой дисплей 4,5 дюйма.\n\nГотов к работе: крепления LinQ для кофров и багажа, буксирует до 680 кг (с усиленным бампером, опция).",
-   "noQty": false,
-   "specs": [
-    "Двухместный",
-    "Турбо, 180 л.с.",
-    "Гусеница Crosscut 154\" × 1,5\""
-   ]
-  },
-  {
    "id": "bought-skandic-sport-2027-1",
-   "stage": "road",
+   "stage": "site",
    "type": "Снегоход",
    "make": "SKI-DOO",
    "model": "Skandic Sport 20\" 600 EFI",
@@ -607,7 +577,7 @@
    "price": 22300,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "",
+   "dest": "pskov",
    "reserved": false,
    "imgs": [
     "img/skandic-sport-2027-b-1.jpg",
@@ -626,7 +596,7 @@
   },
   {
    "id": "bought-skandic-le-2027-1",
-   "stage": "road",
+   "stage": "site",
    "type": "Снегоход",
    "make": "SKI-DOO",
    "model": "Skandic LE 20\" 900 ACE",
@@ -635,7 +605,7 @@
    "price": 25800,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "",
+   "dest": "tver",
    "reserved": false,
    "imgs": [
     "img/skandic-le-900-2027-1.jpg",
@@ -655,7 +625,7 @@
   },
   {
    "id": "bought-skandic-le-2027-2",
-   "stage": "road",
+   "stage": "site",
    "type": "Снегоход",
    "make": "SKI-DOO",
    "model": "Skandic LE 20\" 900 ACE",
@@ -664,7 +634,7 @@
    "price": 25800,
    "eta": "2026-11-27",
    "etaText": "",
-   "dest": "",
+   "dest": "pskov",
    "reserved": false,
    "imgs": [
     "img/skandic-le-900-2027-1.jpg",
