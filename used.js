@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-12-05",
+ "updated": "2026-12-08",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -38,23 +38,6 @@
    "prov": "QC",
    "engine": "900 ACE Turbo, 150 л.с.",
    "note": "Самый оснащённый туристический Expedition, пробег 365 км.",
-   "priv": false
-  },
-  {
-   "id": "c8e2dd7d-6d2a-4645-b985-d1e56d075502",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-renegade-x-900-turbo-r-bas-km-cat_ma53009-c8e2dd7d-6d2a-4645-b985-d1e56d075502",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Renegade",
-   "trim": "X 900 ACE Turbo R",
-   "kind": "sport",
-   "year": 2023,
-   "km": 2628,
-   "price": 13495,
-   "city": "Сен-Раймон",
-   "prov": "QC",
-   "engine": "900 ACE Turbo R, 180 л.с.",
-   "note": "Пробег 2 628 км, полное обслуживание перед продажей.",
    "priv": false
   },
   {
@@ -293,6 +276,40 @@
    "prov": "QC",
    "engine": "850 E-TEC, 165 л.с.",
    "note": "Топовая спортивная версия X-RS с подвеской Smart-Shox, без ДТП, заметно дешевле аналогов.",
+   "priv": false
+  },
+  {
+   "id": "faa04f71-2401-49aa-819b-e8086c524a17",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-mxz-xrs-850-turbo-cat_ma53009-faa04f71-2401-49aa-819b-e8086c524a17",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "MXZ",
+   "trim": "X-RS 850 E-TEC Turbo R",
+   "kind": "sport",
+   "year": 2024,
+   "km": 1498,
+   "price": 16495,
+   "city": "Сен-Паскаль",
+   "prov": "QC",
+   "engine": "850 E-TEC Turbo R, 180 л.с.",
+   "note": "Турбированный спортивный X-RS с пробегом 1 498 км — дешевле аналогичных Turbo R того же года.",
+   "priv": false
+  },
+  {
+   "id": "b79d8284-030d-427d-a795-a6192a37db60",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/lynx-rave-850-cat_ma53008-b79d8284-030d-427d-a795-a6192a37db60",
+   "brand": "BRP",
+   "make": "Lynx",
+   "fam": "Rave",
+   "trim": "RE 850 E-TEC",
+   "kind": "sport",
+   "year": 2023,
+   "km": 3678,
+   "price": 12999,
+   "city": "Барри",
+   "prov": "ON",
+   "engine": "850 E-TEC, 165 л.с.",
+   "note": "Спортивный Lynx Rave с подогревом визора и скребками для льда, заметно дешевле свежих Rave 850.",
    "priv": false
   },
   {
