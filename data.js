@@ -198,7 +198,7 @@
    "model": "XMR 1000R MAX",
    "year": "2027",
    "color": "Loft Green Satin",
-   "price": 27600,
+   "price": 27700,
    "eta": "2026-12-31",
    "etaText": "",
    "dest": "",
