@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-12-10",
+ "updated": "2026-12-13",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -67,7 +67,7 @@
    "kind": "mount",
    "year": 2023,
    "km": 1526,
-   "price": 13384,
+   "price": 12874,
    "city": "Сен-Этьен-де-Гре",
    "prov": "QC",
    "engine": "850 E-TEC, 165 л.с.",
@@ -118,7 +118,7 @@
    "kind": "mount",
    "year": 2022,
    "km": 1500,
-   "price": 12000,
+   "price": 11600,
    "city": "Мария",
    "prov": "QC",
    "engine": "850 E-TEC, 165 л.с.",
@@ -126,20 +126,20 @@
    "priv": true
   },
   {
-   "id": "4543e9c1-b023-4389-909d-ec53acd6a688",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-edge-850-e-tec-154-x-3-cat_ma53009-4543e9c1-b023-4389-909d-ec53acd6a688",
+   "id": "eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-sp-165-850-2-5-e-s-cat_ma53009-eaf0601f-6328-47ca-85ce-ef9dba8cbdee",
    "brand": "BRP",
    "make": "Ski-Doo",
    "fam": "Summit",
-   "trim": "Edge 850 E-TEC 154\"",
+   "trim": "SP 850 E-TEC 165\"",
    "kind": "mount",
-   "year": 2024,
-   "km": 1874,
-   "price": 14995,
-   "city": "Мирабель",
+   "year": 2023,
+   "km": 29,
+   "price": 12895,
+   "city": "Амки",
    "prov": "QC",
    "engine": "850 E-TEC, 165 л.с.",
-   "note": "Горный на шасси REV Gen5 с гусеницей 3\" и стартером SHOT, пробег 1 874 км.",
+   "note": "Горный с гусеницей 165\" × 2,5\" и электростартером, пробег всего 29 км.",
    "priv": false
   },
   {
