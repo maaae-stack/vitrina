@@ -292,10 +292,10 @@ document.addEventListener("load", e => { const t = e.target; if (t && t.tagName 
     if (kind && !kinds.includes(kind)) kind = "";
     chips(document.getElementById("ucKind"), [["", "Любой тип", byBrand.length], ...kinds.map(k => [k, KINDS[k], byBrand.filter(x => x.kind === k).length])], kind, "data-uk");
     const list = byBrand.filter(x => !kind || x.kind === kind);
-    shown = open ? list.length : STEP();
+    shown = list.length;
     document.getElementById("usedList").innerHTML = list.map(card).join("");
     const more = document.getElementById("usedMore");
-    more.hidden = list.length <= STEP();
+    more.hidden = true;
     more.innerHTML = open ? "Свернуть" : `Показать ещё ${list.length - shown}`;
   }
   render();

@@ -165,7 +165,7 @@
 
 <script src="data.js?v=20261210b"></script>
 <script src="used.js?v=20261213a"></script>
-<script src="assets/site.js?v=20261125a"></script>
+<script src="assets/site.js?v=20261215a"></script>
 <script>
 let active = "all";
 const openGrp = new Set();
@@ -199,7 +199,7 @@ function render(){
     if (!groups.length) return "";
     const H = many ? "h4" : "h3";
     return `<section class="kind" id="kind-${x.k.k}">${many ? `<h3>${KIND_ICON[x.k.k] || ""}${esc(x.k.t)}</h3>` : ""}` +
-      groups.map(y => { const key = x.k.k + ":" + y.g.k, lim = (active !== "all" || openGrp.has(key)) ? y.items.length : grpLimit(), rest = y.items.length - lim; return `<section class="grp"><div class="grp-h"><${H}>${esc(y.g.t)}</${H}><p>${esc(y.g.d)}</p></div><div class="grid">${y.items.slice(0, lim).map(card).join("")}</div>${rest > 0 ? `<button class="more-btn" type="button" data-more="${key}">Показать все: ${y.items.length}</button>` : (openGrp.has(key) && active === "all" ? `<button class="more-btn" type="button" data-more="${key}">Свернуть</button>` : "")}</section>`; }).join("") + `</section>`;
+      groups.map(y => { const key = x.k.k + ":" + y.g.k, lim = y.items.length, rest = 0; return `<section class="grp"><div class="grp-h"><${H}>${esc(y.g.t)}</${H}><p>${esc(y.g.d)}</p></div><div class="grid">${y.items.slice(0, lim).map(card).join("")}</div></section>`; }).join("") + `</section>`;
   }).join("");
   document.getElementById("list").innerHTML = html || `<p class="lead">Сейчас обновляем список. Оставьте заявку ниже, и мы подберём технику.</p>`;
 }
