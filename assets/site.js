@@ -43,6 +43,13 @@ function cityToggle(){
   return `<div class="city" role="group" aria-label="Ваш город">${Object.entries(SELLERS).map(([k, s]) => `<button type="button" data-city="${k}" aria-pressed="${k === CITY}">${esc(s.city)}</button>`).join("")}</div>`;
 }
 
+const PREP_T = "Расширенная предпродажная подготовка";
+function prepLine(it){ return it.prep ? `<div class="prep"><span aria-hidden="true">✓</span> ${PREP_T} включена</div>` : ""; }
+function prepHtml(it){
+  if (!it.prep) return "";
+  const w = (it.prep.works || []).map(x => `<li>${esc(x)}</li>`).join("");
+  return `<section class="desc prep-box" aria-labelledby="prepH"><h2 id="prepH">${PREP_T}</h2><p><b>${it.prep.rub ? "Стоимость подготовки " + fmt(it.prep.rub) + " ₽ уже включена в цену в рублях." : "Уже включена в стоимость."}</b> Снегоход прошёл полное техобслуживание и проверку${it.prep.by ? " в " + esc(it.prep.by) : ""}: можно забирать и сразу ехать.</p><ul>${w}</ul></section>`;
+}
 function descHtml(it){
   const t = String(it.desc || "").trim(); if (!t) return "";
   const ps = t.split(/\n\s*\n/).map(p => p.trim()).filter(Boolean).map(p => {
@@ -67,7 +74,7 @@ function grouped(items){
   const map = new Map(); let n = 0;
   items.forEach(it => {
     const canGroup = true;
-    const key = canGroup ? [it.stage, it.type, it.make, it.model, it.year, it.color, it.price, it.eta, it.etaText, it.dest, it.reserved, (it.imgs || []).join(",")].join("|") : "u" + (++n);
+    const key = canGroup ? [it.stage, it.type, it.make, it.model, it.year, it.color, it.price, it.eta, it.etaText, it.dest, it.reserved, it.prep ? "prep" : "", (it.imgs || []).join(",")].join("|") : "u" + (++n);
     if (!map.has(key)) map.set(key, {...it, qty: 0, ids: []});
     const g = map.get(key); g.qty++; g.ids.push(it.id);
   });
@@ -89,7 +96,7 @@ function galleryHtml(it, eager){
 }
 function priceHtml(it){
   return it.price > 0
-    ? `<div class="usd num">${fmt(it.price)} $</div><div class="rub num">≈ ${fmt(it.price * DATA.rate)} ₽ по курсу ${rateStr()}</div><div class="rub">цена в Москве</div>`
+    ? `<div class="usd num">${fmt(it.price)} $</div><div class="rub num">≈ ${fmt(it.price * DATA.rate + (it.prep && it.prep.rub || 0))} ₽ по курсу ${rateStr()}</div>${it.prep && it.prep.rub ? `<div class="rub">включая предпродажную подготовку ${fmt(it.prep.rub)} ₽</div>` : ""}<div class="rub">цена в Москве</div>`
     : `<div class="soon">Цену уточняйте</div><div class="rub">можно забронировать уже сейчас</div>`;
 }
 const askLabel = it => it.reserved ? "Узнать о похожей" : it.stage === "offer" ? "Заказать" : "Забронировать";

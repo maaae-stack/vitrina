@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@1,800&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=20261130a">
+<link rel="stylesheet" href="assets/site.css?v=20261215a">
 <link rel="icon" href="img/favicon-64.png?v=1" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png?v=1">
 </head>
@@ -163,9 +163,9 @@
 <div class="toast" id="toast" hidden></div>
 <div class="sheet-bg" id="sheet" hidden></div>
 
-<script src="data.js?v=20261210b"></script>
+<script src="data.js?v=20261215a"></script>
 <script src="used.js?v=20261213a"></script>
-<script src="assets/site.js?v=20261215a"></script>
+<script src="assets/site.js?v=20261215b"></script>
 <script>
 let active = "all";
 const openGrp = new Set();
@@ -176,7 +176,7 @@ function card(it){
     <div class="ph">${galleryHtml(it, false)}${pillsHtml(it)}${(!it.noQty && (it.qty > 1 || it.stage === "preorder" || it.stage === "offer")) ? `<span class="qty">${it.qty} шт.</span>` : ""}</div>
     <div class="body">
       <div><h4><a href="${modelUrl(it)}">${esc(title(it))}</a></h4><div class="meta">${esc(yearStr(it))}, ${esc(it.color || "цвет уточняется")}${(it.specs || []).length ? ", " + it.specs.map(s => esc(s)).join(", ") : ""}</div></div>
-      <div class="price">${priceHtml(it)}</div>
+      <div class="price">${priceHtml(it)}</div>${prepLine(it)}
       <dl class="facts"><dt>В Москве</dt><dd>${esc(eta(it))}</dd>${w ? `<dt>Где смотреть</dt><dd>${esc(w)}</dd>` : ""}</dl>
       <div class="actions"><a class="btn" href="${modelUrl(it)}">Подробнее</a><button class="btn primary" type="button" data-ask="${esc(it.ids[0])}">${askLabel(it)}</button></div>
     </div></article>`;

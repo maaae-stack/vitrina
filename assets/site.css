@@ -465,3 +465,8 @@ h2{font-weight:800;letter-spacing:-.025em;line-height:1;font-size:clamp(32px,5.2
   .promise-x li:last-child{border-bottom:0}
   .faq summary{padding:18px 48px 18px 0}
 }
+
+.prep{margin-top:8px;background:var(--ok-soft);color:var(--ok);border-radius:8px;padding:8px 12px;font-size:14px;font-weight:600;line-height:1.35}
+.prep span{margin-right:4px}
+.prep-box ul{margin:0 0 14px;padding-left:20px}
+.prep-box li{margin:0 0 6px;font-size:16px;line-height:1.5}
