@@ -66,7 +66,7 @@ function eta(it){
   const [y, m, d] = it.eta.split("-").map(Number);
   return (d <= 10 ? "начало " : d <= 20 ? "середина " : "конец ") + MONTHS[m - 1] + " " + y;
 }
-function where(it){ if (it.stage === "site") return it.dest === "pskov" ? "Псков" : it.dest === "tver" ? "Тверь" : "Москва"; if (it.stage === "moscow") return "Россия"; return ""; }
+function where(it){ if (it.stage === "site" && it.seeAt) return it.seeAt; if (it.stage === "site") return it.dest === "pskov" ? "Псков" : it.dest === "tver" ? "Тверь" : "Москва"; if (it.stage === "moscow") return "Россия"; return ""; }
 function groupOf(it){ return GROUPS.find(g => g.stages.includes(it.stage)) || GROUPS[GROUPS.length - 1]; }
 
 /* Identical preorders/offers are shown as one model with a quantity. Each group keeps the id of its first unit. */

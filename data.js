@@ -63,7 +63,8 @@
    "noQty": false,
    "specs": [
     "Одноместный"
-   ]
+   ],
+   "seeAt": "Санкт-Петербург"
   },
   {
    "id": "preorder-xmr-1",
