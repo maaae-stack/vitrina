@@ -311,7 +311,7 @@
   },
   {
    "id": "preorder-max-ltd-1",
-   "stage": "preorder",
+   "stage": "bought",
    "type": "Квадроцикл",
    "make": "CAN-AM",
    "model": "MAX Limited 1000R",
