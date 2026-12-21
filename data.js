@@ -1,10 +1,10 @@
 /* Generated from the internal tracker. Only client-safe fields. */
 /*DATA-START*/const DATA = {
- "rate": 85.1,
+ "rate": 84.86,
  "rubMarkup": 1.65,
- "rateDate": "2026-12-21",
+ "rateDate": "2026-12-22",
  "epsmRub": 180000.0,
- "updated": "2026-12-21T14:14:45+03:00",
+ "updated": "2026-12-22T00:03:00+03:00",
  "items": [
   {
    "id": "example-2",
