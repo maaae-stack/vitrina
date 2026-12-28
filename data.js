@@ -2,9 +2,9 @@
 /*DATA-START*/const DATA = {
  "rate": 83.55,
  "rubMarkup": 1.65,
- "rateDate": "2026-12-27",
+ "rateDate": "2026-12-28",
  "epsmRub": 180000.0,
- "updated": "2026-12-27T13:44:36+03:00",
+ "updated": "2026-12-28T15:31:50+03:00",
  "items": [
   {
    "id": "example-2",
