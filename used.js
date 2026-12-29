@@ -1,5 +1,5 @@
 /*USED-START*/const USED = {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "calc": {
   "mk": 1500,
   "tax": 15,
@@ -22,23 +22,6 @@
    "engine": "900 ACE Turbo, 130 л.с.",
    "note": "Как новый, всего 235 км; обогрев сиденья, фаркоп, защита днища, запасной ремень.",
    "priv": true
-  },
-  {
-   "id": "6c20955c-7fab-4070-adbe-2adbc1a435eb",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-expedition-sport-900-ace-cat_ma53009-6c20955c-7fab-4070-adbe-2adbc1a435eb",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Expedition",
-   "trim": "Sport 900 ACE",
-   "kind": "tour",
-   "year": 2026,
-   "km": 4085,
-   "price": 11995,
-   "city": "Сен-Мишель-де-Сен",
-   "prov": "QC",
-   "engine": "900 ACE, 90 л.с.",
-   "note": "Двухместный, 2026 года, заметно дешевле похожих; гарантия до января 2027.",
-   "priv": false
   },
   {
    "id": "59a759c2-de59-4fd2-9d4d-eb12d90315fe",
@@ -143,23 +126,6 @@
    "priv": false
   },
   {
-   "id": "8a106719-aded-48a1-808f-c828ab0b46fb",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-backcountry-600r-cat_ma53009-8a106719-aded-48a1-808f-c828ab0b46fb",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "Backcountry",
-   "trim": "600R E-TEC",
-   "kind": "cross",
-   "year": 2022,
-   "km": 1680,
-   "price": 8495,
-   "city": "Л'Ансьен-Лоретт",
-   "prov": "QC",
-   "engine": "600R E-TEC, 125 л.с.",
-   "note": "Пробег всего 1 680 км, состояние как у нового.",
-   "priv": false
-  },
-  {
    "id": "faa04f71-2401-49aa-819b-e8086c524a17",
    "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-mxz-xrs-850-turbo-cat_ma53009-faa04f71-2401-49aa-819b-e8086c524a17",
    "brand": "BRP",
@@ -245,23 +211,6 @@
    "priv": false
   },
   {
-   "id": "4d05177f-f90c-4950-99e9-e8c8d2a5b9ed",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-mxz-x-rs-850-e-tec-smartshox-grey-cat_ma53009-4d05177f-f90c-4950-99e9-e8c8d2a5b9ed",
-   "brand": "BRP",
-   "make": "Ski-Doo",
-   "fam": "MXZ",
-   "trim": "X-RS 850 E-TEC Smart-Shox",
-   "kind": "sport",
-   "year": 2024,
-   "km": 4000,
-   "price": 12495,
-   "city": "Мон-Лорье",
-   "prov": "QC",
-   "engine": "850 E-TEC, 165 л.с.",
-   "note": "Спортивный X-RS с подвеской Smart-Shox заметно дешевле аналогичных 2023–2024 годов.",
-   "priv": false
-  },
-  {
    "id": "9a4d3d1d-0ccb-4eb0-9f48-74efb04ffb2e",
    "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-tundra-le-600-efi-charger-1-5-cat_ma53009-9a4d3d1d-0ccb-4eb0-9f48-74efb04ffb2e",
    "brand": "BRP",
@@ -296,20 +245,37 @@
    "priv": false
   },
   {
-   "id": "68050474-f049-4487-aa98-83027a24484f",
-   "url": "https://www.autotrader.ca/snowmobiles/offers/lynx-brutal-re-850-e-tec-red-cat_ma53008-68050474-f049-4487-aa98-83027a24484f",
+   "id": "40562180-f137-4e78-ae6c-0689ff01603a",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-summit-x-w-expert-pkg-175-850-e-tec-cat_ma53009-40562180-f137-4e78-ae6c-0689ff01603a",
    "brand": "BRP",
-   "make": "Lynx",
-   "fam": "Brutal",
-   "trim": "RE 850 E-TEC",
-   "kind": "cross",
-   "year": 2024,
-   "km": 3800,
-   "price": 15995,
-   "city": "Мон-Лорье",
+   "make": "Ski-Doo",
+   "fam": "Summit",
+   "trim": "X Expert 175\" 850 E-TEC",
+   "kind": "mount",
+   "year": 2023,
+   "km": 1526,
+   "price": 12874,
+   "city": "Сент-Этьен-де-Гре",
    "prov": "QC",
    "engine": "850 E-TEC, 165 л.с.",
-   "note": "Кроссовер с широкой гусеницей 20\" для целины и трасс.",
+   "note": "Горный с самой длинной гусеницей 175\", малый пробег, гусеница в хорошем состоянии.",
+   "priv": false
+  },
+  {
+   "id": "b9d7f825-16f4-42ff-847d-5fc1a1dcd5ad",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/ski-doo-backcountry-sport-600-efi-cat_ma53009-b9d7f825-16f4-42ff-847d-5fc1a1dcd5ad",
+   "brand": "BRP",
+   "make": "Ski-Doo",
+   "fam": "Backcountry",
+   "trim": "Sport 600 EFI 146\"",
+   "kind": "cross",
+   "year": 2022,
+   "km": 1056,
+   "price": 7750,
+   "city": "Жонкьер",
+   "prov": "QC",
+   "engine": "600 EFI, 85 л.с.",
+   "note": "Кроссовер 50/50 с электростартером и всего 1 056 км, прошёл проверку.",
    "priv": false
   },
   {
@@ -446,6 +412,23 @@
    "prov": "QC",
    "engine": "800, 2Т",
    "note": "Горный с пробегом всего 208 км, прошёл проверку перед продажей.",
+   "priv": false
+  },
+  {
+   "id": "bdad1b54-31cb-40b1-94a7-359592bc368e",
+   "url": "https://www.autotrader.ca/snowmobiles/offers/yamaha-viper-ltx-dx-cat_ma50107-bdad1b54-31cb-40b1-94a7-359592bc368e",
+   "brand": "Yamaha",
+   "make": "Yamaha",
+   "fam": "Viper",
+   "trim": "L-TX DX",
+   "kind": "tour",
+   "year": 2024,
+   "km": 4292,
+   "price": 12495,
+   "city": "Сент-Эсташ",
+   "prov": "QC",
+   "engine": "1049, 3 цил., 4Т",
+   "note": "Комфортный трёхцилиндровый Yamaha для трасс, прошёл многоточечную проверку.",
    "priv": false
   }
  ]
